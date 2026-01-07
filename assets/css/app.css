@@ -1,0 +1,63 @@
+/* This file is for your main application CSS */
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+/* Phoenix LiveView uses Phoenix. Flash for flash messages which show up
+   automatically because of the default template in root.html.heex */
+.phx-click-loading {
+  @apply opacity-50;
+}
+.phx-submit-loading {
+  @apply opacity-50;
+}
+.phx-change-loading {
+  @apply opacity-50;
+}
+
+/* Alerts and form errors used by phx.new */
+.alert {
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+}
+.alert-info {
+  color: #31708f;
+  background-color: #d9edf7;
+  border-color: #bce8f1;
+}
+.alert-warning {
+  color: #8a6d3b;
+  background-color: #fcf8e3;
+  border-color: #faebcc;
+}
+.alert-danger {
+  color: #a94442;
+  background-color: #f2dede;
+  border-color: #ebccd1;
+}
+
+/* Pagination */
+.pagination {
+  @apply flex justify-center space-x-2 my-4;
+}
+.pagination a {
+  @apply px-3 py-2 bg-gray-200 rounded hover:bg-gray-300;
+}
+.pagination .active {
+  @apply bg-blue-600 text-white;
+}
+
+/* Custom Kanban styles */
+.kanban-column {
+  @apply min-w-[300px] bg-gray-100 rounded-lg p-4;
+}
+
+.kanban-card {
+  @apply bg-white rounded shadow-sm p-3 mb-2 cursor-pointer hover:shadow-md transition-shadow;
+}
+
+.card-label {
+  @apply inline-block px-2 py-1 text-xs rounded text-white mr-1 mb-1;
+}
